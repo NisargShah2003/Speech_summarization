@@ -1,0 +1,1 @@
+rouge.calculate_rouge(config_dict.get("human_generated_summary_path"), config_dict.get("machine_generated_summary_path"))
